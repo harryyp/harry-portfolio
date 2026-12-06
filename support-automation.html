@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Support Automation | HARRY</title>
+
+    <meta name="description" content="Explore HARRY's AI Support Automation project, designed to analyze emails, detect urgency and sentiment, and suggest replies.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .project-page {
+            max-width: 1000px;
+            margin: auto;
+            padding: 60px 25px;
+        }
+
+        .project-hero {
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        .project-hero h1 {
+            color: #00c8ff;
+            font-size: 38px;
+            margin-bottom: 20px;
+        }
+
+        .project-hero p {
+            max-width: 750px;
+            margin: auto;
+            line-height: 1.8;
+        }
+
+        .detail-section {
+            background: rgba(30, 45, 70, 0.65);
+            border: 1px solid rgba(0, 200, 255, 0.3);
+            border-radius: 15px;
+            padding: 28px;
+            margin-bottom: 25px;
+        }
+
+        .detail-section h2 {
+            color: #00c8ff;
+            margin-bottom: 18px;
+        }
+
+        .detail-section p {
+            line-height: 1.9;
+            color: #d1d5db;
+        }
+
+        .detail-section ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .detail-section li {
+            margin: 13px 0;
+            color: #d1d5db;
+        }
+
+        .detail-section li::before {
+            content: "✓";
+            color: #00c8ff;
+            margin-right: 10px;
+        }
+
+        .workflow {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 15px;
+        }
+
+        .workflow-step {
+            background: rgba(0, 200, 255, 0.08);
+            border: 1px solid rgba(0, 200, 255, 0.25);
+            border-radius: 10px;
+            padding: 18px;
+            text-align: center;
+        }
+
+        .workflow-step h3 {
+            color: #00c8ff;
+            margin-bottom: 10px;
+        }
+
+        .back-button {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            border: 1px solid #00c8ff;
+            border-radius: 30px;
+            color: #00c8ff;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .back-button:hover {
+            background: #00c8ff;
+            color: #08111f;
+        }
+
+        @media (max-width: 600px) {
+            .project-hero h1 {
+                font-size: 29px;
+            }
+
+            .project-page {
+                padding: 35px 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">HARRY.</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html#services">Services</a>
+            <a href="index.html#projects">Projects</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main class="project-page">
+
+        <section class="project-hero">
+            <h1>AI Support Automation</h1>
+
+            <p>
+                An intelligent email management system designed to
+                analyze incoming customer messages, identify their
+                urgency and sentiment, and generate suggested replies
+                for human review.
+            </p>
+
+            <span class="project-status">Completed Project</span>
+        </section>
+
+        <section class="detail-section">
+            <h2>Project Overview</h2>
+
+            <p>
+                Businesses receive many customer emails every day.
+                Manually reviewing and organizing every message
+                can consume valuable time.
+            </p>
+
+            <p>
+                This automation uses AI to analyze incoming emails,
+                classify customer requests, detect urgency and
+                sentiment, and prepare suggested responses.
+            </p>
+        </section><section class="detail-section">
+            <h2>The Problem</h2>
+
+            <ul>
+                <li>Manually reviewing large numbers of emails.</li>
+                <li>Difficulty identifying urgent customer requests.</li>
+                <li>Time-consuming email categorization.</li>
+                <li>Writing individual responses repeatedly.</li>
+            </ul>
+        </section>
+
+        <section class="detail-section">
+            <h2>How It Works</h2>
+
+            <div class="workflow">
+
+                <div class="workflow-step">
+                    <h3>01. Trigger</h3>
+                    <p>Gmail receives a new customer email.</p>
+                </div>
+
+                <div class="workflow-step">
+                    <h3>02. AI Analysis</h3>
+                    <p>AI analyzes the email and identifies its category, urgency, and sentiment.</p>
+                </div>
+
+                <div class="workflow-step">
+                    <h3>03. Processing</h3>
+                    <p>The system generates a suggested reply and next action.</p>
+                </div>
+
+                <div class="workflow-step">
+                    <h3>04. Storage</h3>
+                    <p>The analysis results are saved in Google Sheets for review.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="detail-section">
+            <h2>Key Features</h2>
+
+            <ul>
+                <li>Automated Email Analysis</li>
+                <li>AI-Powered Email Categorization</li>
+                <li>Urgency Detection</li>
+                <li>Customer Sentiment Analysis</li>
+                <li>Suggested Reply Generation</li>
+                <li>Next Action Recommendations</li>
+                <li>Human Review Before Sending</li>
+            </ul>
+        </section>
+
+        <section class="detail-section">
+            <h2>Tools & Technologies</h2>
+
+            <ul>
+                <li>Zapier – Workflow Automation</li>
+                <li>Gmail – Email Integration</li>
+                <li>AI by Zapier – Intelligent Email Analysis</li>
+                <li>Google Sheets – Data Storage and Review</li>
+            </ul>
+        </section>
+
+        <section class="detail-section">
+            <h2>Project Outcome</h2>
+
+            <p>
+                The completed workflow automatically processes incoming
+                emails, organizes AI-generated insights, and prepares
+                suggested replies while keeping the final sending
+                decision under human control.
+            </p>
+        </section>
+
+        <div style="text-align: center;">
+            <a href="index.html#projects" class="back-button">
+                ← Back to Projects
+            </a>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>HARRY. | AI Automation & Intelligent Systems</p>
+        <p>© 2026 HARRY. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

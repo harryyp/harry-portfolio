@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Invoice Processing | HARRY</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .project-page {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .project-hero {
+            text-align: center;
+            padding: 45px 25px;
+            margin-bottom: 30px;
+            background: #0d1b2a;
+            border: 1px solid rgba(0, 200, 255, 0.2);
+            border-radius: 18px;
+        }
+
+        .project-hero h1 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .project-hero p {
+            color: #cbd5e1;
+            line-height: 1.8;
+            max-width: 750px;
+            margin: 0 auto 20px;
+        }
+
+        .project-status {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 7px 15px;
+            border: 1px solid #00c8ff;
+            border-radius: 20px;
+            color: #00c8ff;
+            font-size: 12px;
+        }
+
+        .detail-section {
+            margin-top: 25px;
+        }
+
+        .info-card {
+            display: block;
+            height: auto;
+            min-height: 0;
+            padding: 25px;
+            background: #0d1b2a;
+            border: 1px solid rgba(0, 200, 255, 0.18);
+            border-radius: 15px;
+        }
+
+        .info-card h2 {
+            color: #00c8ff;
+            margin-bottom: 15px;
+        }
+
+        .info-card p {
+            color: #cbd5e1;
+            line-height: 1.8;
+            margin: 0;
+        }
+
+        .info-card ul {
+            list-style: none;
+            padding: 0;
+            margin: 15px 0 0;
+        }
+
+        .info-card li {
+            color: #cbd5e1;
+            margin-bottom: 10px;
+            line-height: 1.7;
+        }
+
+        .info-card li::before {
+            content: "✓";
+            color: #00c8ff;
+            margin-right: 10px;
+        }
+
+        .workflow {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            align-items: start;
+            gap: 18px;
+            margin-top: 20px;
+        }
+
+        .step-card {
+            display: block;
+            height: auto;
+            min-height: 0;
+            align-self: start;
+            padding: 20px;
+            background: #102338;
+            border: 1px solid rgba(0, 200, 255, 0.15);
+            border-radius: 12px;
+        }
+
+        .step-card h3 {
+            color: #ffffff;
+            font-size: 17px;
+            margin-bottom: 12px;
+        }
+
+        .step-card p {
+            color: #cbd5e1;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        .back-button {
+            display: inline-block;
+            margin-top: 35px;
+            padding: 13px 24px;
+            color: #00c8ff;
+            border: 1px solid #00c8ff;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .back-button:hover {
+            background: #00c8ff;
+            color: #07111f;
+        }
+
+        @media (max-width: 600px) {
+            .project-page {
+                padding: 35px 16px;
+            }
+
+            .project-hero {
+                padding: 35px 18px;
+            }
+
+            .project-hero h1 {
+                font-size: 29px;
+            }
+
+            .workflow {
+                grid-template-columns: 1fr;
+            }
+
+            .info-card {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">HARRY</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html#projects">Projects</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main class="project-page">
+
+        <section class="project-hero">
+
+            <h1>AI Invoice Processing Automation</h1>
+
+            <p>
+                An intelligent invoice processing system that extracts
+                financial data from PDF invoices, organizes information,
+                detects duplicate invoices, and flags incomplete records
+                for human review.
+            </p>
+
+            <span class="project-status">Completed Project</span>
+
+        </section>
+
+        <section class="detail-section">
+
+            <div class="info-card">
+
+                <h2>Project Overview</h2>
+
+                <p>
+                    This automation processes invoice attachments received
+                    through Gmail.
+
+                    It uses AI-powered invoice parsing to extract important
+                    information and automatically stores the results in
+                    Google Sheets for tracking and review.
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="detail-section">
+
+            <div class="info-card">
+
+                <h2>The Problem</h2>
+
+                <p>
+                    Manually reviewing PDF invoices and entering financial
+                    information into spreadsheets takes time and can lead
+                    to data-entry errors.
+
+                    Businesses also need a way to identify duplicate
+                    invoices and flag incomplete records before processing.
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="detail-section">
+
+            <div class="info-card">
+
+                <h2>How It Works</h2>
+
+                <div class="workflow">
+
+                    <div class="step-card">
+                        <h3>01. Invoice Reception</h3>
+
+                        <p>
+                            The system monitors Gmail for incoming emails
+                            containing PDF invoice attachments.
+                        </p>
+                    </div>
+
+                    <div class="step-card">
+                        <h3>02. AI Data Extraction</h3>
+
+                        <p>
+                            PDF.co AI Invoice Parser extracts key invoice
+                            details, including vendor, invoice number,
+                            dates, amounts, currency, and payment status.
+                        </p>
+                    </div>
+
+                    <div class="step-card">
+                        <h3>03. Data Organization</h3>
+
+                        <p>
+                            Extracted information is organized and saved
+                            in Google Sheets, creating a structured
+                            invoice database.
+                        </p>
+                    </div>
+
+                    <div class="step-card">
+                        <h3>04. Validation & Duplicate Detection</h3>
+
+                        <p>
+                            The system checks for existing invoice records
+                            and identifies incomplete information.
+                            Records are assigned an appropriate review
+                            status for human verification.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="detail-section">
+
+            <div class="info-card">
+
+                <h2>Key Features</h2>
+
+                <ul>
+                    <li>Gmail PDF Attachment Monitoring</li>
+                    <li>AI-Powered Invoice Data Extraction</li>
+                    <li>Automatic Google Sheets Data Entry</li>
+                    <li>Duplicate Invoice Detection</li>
+                    <li>Incomplete Invoice Identification</li>
+                    <li>Automated Review Status Assignment</li>
+                    <li>Human Review Workflow</li>
+                </ul>
+
+            </div>
+
+        </section>
+
+        <section class="detail-section">
+
+            <div class="info-card">
+
+                <h2>Tools & Technologies</h2>
+
+                <ul>
+                    <li>Make (Integromat)</li>
+                    <li>Gmail</li>
+                    <li>PDF.co AI Invoice Parser</li>
+                    <li>Google Sheets</li>
+                </ul>
+
+            </div>
+
+        </section>
+
+        <section class="detail-section">
+
+            <div class="info-card">
+
+                <h2>Project Outcome</h2>
+
+                <p>
+                    The system successfully extracts invoice information,
+                    stores structured records, detects duplicate invoices,
+                    and assigns review statuses.
+
+                    Incomplete invoices can be flagged for human review,
+                    while successfully extracted records are organized
+                    for further processing.
+
+                    The complete workflow has passed its end-to-end tests
+                    using sample invoices.
+                </p>
+
+            </div>
+
+        </section>
+
+        <a href="index.html#projects" class="back-button">
+            ← Back to Projects
+        </a>
+
+    </main>
+
+    <footer>
+        <p>© 2026 HARRY. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

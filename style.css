@@ -1,0 +1,267 @@
+/* HARRY - Main Styles */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #050b18;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* Header */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: rgba(5, 11, 24, 0.95);
+    border-bottom: 1px solid #12345a;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    color: #16aaff;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #dce8f8;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #16aaff;
+}
+
+/* Hero */
+
+.hero {
+    min-height: 620px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 80px 20px;
+    background:
+        radial-gradient(circle at center, #102d54 0%, #050b18 65%);
+}
+
+.hero h1 {
+    font-size: clamp(45px, 7vw, 82px);
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #12aaff;
+    text-shadow: 0 0 25px #008cff66;
+}
+
+.hero p {
+    max-width: 700px;
+    color: #b7c8df;
+    font-size: 19px;
+    margin-bottom: 35px;
+}
+
+/* Buttons */
+
+.button {
+    display: inline-block;
+    background: linear-gradient(90deg, #008cff, #13b8ff);
+    color: white;
+    padding: 15px 32px;
+    border-radius: 40px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+    box-shadow: 0 0 20px #008cff44;
+}
+
+.button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 30px #008cff88;
+}
+
+/* Sections */
+
+.section {
+    padding: 85px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.section > p {
+    color: #a9bad0;
+    font-size: 17px;
+}
+
+/* Projects */
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.card {
+    background: linear-gradient(145deg, #101e34, #091326);
+    border: 1px solid #174b78;
+    border-radius: 15px;
+    padding: 35px 22px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #12aaff;
+    box-shadow: 0 10px 30px #008cff22;
+}
+
+.card h3 {
+    color: #16aaff;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #b7c8df;
+}
+
+/* Contact */
+
+#contact {
+    background: linear-gradient(90deg, #07152a, #102b4b, #07152a);
+    border-top: 1px solid #1264a0;
+    border-bottom: 1px solid #1264a0;
+}
+
+/* Footer */
+
+footer {
+    padding: 30px 15px;
+    text-align: center;
+    color: #8498b3;
+    font-size: 14px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 650px) {
+
+    header {
+        flex-direction: column;
+        gap: 18px;
+        padding: 20px 10px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .section {
+        padding: 60px 6%;
+    }
+
+    .section h2 {
+        font-size: 30px;
+    }
+}.card ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 18px;
+}
+
+.card li {
+    margin-bottom: 10px;
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+.card li::before {
+    content: "✓";
+    color: #00c8ff;
+    margin-right: 8px;
+}
+
+.project-status {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 6px 12px;
+    border: 1px solid #00c8ff;
+    border-radius: 20px;
+    color: #00c8ff;
+    font-size: 12px;
+}.project-card-link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+}
+
+.project-card-link:focus-visible {
+    outline: 2px solid #00c8ff;
+    outline-offset: 5px;
+    border-radius: 15px;
+}.project-card-link,
+.project-card-link:visited,
+.project-card-link:hover,
+.project-card-link:active {
+    color: inherit;
+    text-decoration: none;
+}.contact-btn,
+.contact-btn:link,
+.contact-btn:visited {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #00c8ff;
+    border: 2px solid #00c8ff;
+    border-radius: 10px;
+    color: #07111f;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.contact-btn:hover {
+    background: transparent;
+    color: #00c8ff;
+    text-decoration: none;
+}

@@ -1,0 +1,355 @@
+\<!DOCTYPE html>
+
+\<html lang="en">
+
+\<head>     \<meta charset="UTF-8">     \<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+```
+<title>AI Appointment Booking | HARRY</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+    .project-page {
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 60px 20px;
+    }
+
+    .project-hero {
+        text-align: center;
+        padding: 45px 25px;
+        margin-bottom: 30px;
+        background: #0d1b2a;
+        border: 1px solid rgba(0, 200, 255, 0.2);
+        border-radius: 18px;
+    }
+
+    .project-hero h1 {
+        font-size: 40px;
+        margin-bottom: 20px;
+    }
+
+    .project-hero p {
+        color: #cbd5e1;
+        line-height: 1.8;
+        max-width: 750px;
+        margin: 0 auto 20px;
+    }
+
+    .project-status {
+        display: inline-block;
+        margin-top: 15px;
+        padding: 7px 15px;
+        border: 1px solid #00c8ff;
+        border-radius: 20px;
+        color: #00c8ff;
+        font-size: 12px;
+    }
+
+    .detail-section {
+        margin-top: 25px;
+    }
+
+    .info-card {
+        display: block;
+        height: auto;
+        min-height: 0;
+        padding: 25px;
+        background: #0d1b2a;
+        border: 1px solid rgba(0, 200, 255, 0.18);
+        border-radius: 15px;
+    }
+
+    .info-card h2 {
+        color: #00c8ff;
+        margin-bottom: 15px;
+    }
+
+    .info-card p {
+        color: #cbd5e1;
+        line-height: 1.8;
+        margin: 0;
+    }
+
+    .info-card ul {
+        list-style: none;
+        padding: 0;
+        margin: 15px 0 0;
+    }
+
+    .info-card li {
+        color: #cbd5e1;
+        margin-bottom: 10px;
+        line-height: 1.7;
+    }
+
+    .info-card li::before {
+        content: "✓";
+        color: #00c8ff;
+        margin-right: 10px;
+    }
+
+    .workflow {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: start;
+        gap: 18px;
+        margin-top: 20px;
+    }
+
+    .step-card {
+        display: block;
+        height: auto;
+        min-height: 0;
+        align-self: start;
+        padding: 20px;
+        background: #102338;
+        border: 1px solid rgba(0, 200, 255, 0.15);
+        border-radius: 12px;
+    }
+
+    .step-card h3 {
+        color: #ffffff;
+        font-size: 17px;
+        margin-bottom: 12px;
+    }
+
+    .step-card p {
+        color: #cbd5e1;
+        line-height: 1.7;
+        margin: 0;
+    }
+
+    .back-button {
+        display: inline-block;
+        margin-top: 35px;
+        padding: 13px 24px;
+        color: #00c8ff;
+        border: 1px solid #00c8ff;
+        border-radius: 8px;
+        text-decoration: none;
+        transition: 0.3s;
+    }
+
+    .back-button:hover {
+        background: #00c8ff;
+        color: #07111f;
+    }
+
+    @media (max-width: 600px) {
+        .project-page {
+            padding: 35px 16px;
+        }
+
+        .project-hero {
+            padding: 35px 18px;
+        }
+
+        .project-hero h1 {
+            font-size: 29px;
+        }
+
+        .workflow {
+            grid-template-columns: 1fr;
+        }
+
+        .info-card {
+            padding: 20px;
+        }
+    }
+</style>
+```
+
+\</head>
+
+\<body>
+
+```
+<header>
+    <div class="logo">HARRY</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#contact">Contact</a>
+    </nav>
+</header>
+
+<main class="project-page">
+
+    <section class="project-hero">
+
+        <h1>AI Appointment Booking Automation</h1>
+
+        <p>
+            An intelligent appointment management system that
+            checks calendar availability, processes booking
+            requests, confirms appointments, and sends automated
+            email reminders.
+        </p>
+
+        <span class="project-status">Completed Project</span>
+
+    </section>
+
+    <section class="detail-section">
+
+        <div class="info-card">
+
+            <h2>Project Overview</h2>
+
+            <p>
+                This automation helps businesses manage appointment
+                requests more efficiently.
+
+                It checks Google Calendar availability, creates
+                confirmed appointments, sends confirmation emails,
+                and manages automated appointment reminders.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section class="detail-section">
+
+        <div class="info-card">
+
+            <h2>The Problem</h2>
+
+            <p>
+                Managing appointments manually can lead to scheduling
+                conflicts, delayed confirmations, and missed reminders.
+
+                Businesses need a reliable process to check availability,
+                organize bookings, and keep customers informed.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section class="detail-section">
+
+        <div class="info-card">
+
+            <h2>How It Works</h2>
+
+            <div class="workflow">
+
+                <div class="step-card">
+                    <h3>01. Booking Request</h3>
+
+                    <p>
+                        A customer submits an appointment request
+                        through the booking database.
+                    </p>
+                </div>
+
+                <div class="step-card">
+                    <h3>02. Availability Check</h3>
+
+                    <p>
+                        The system checks Google Calendar to determine
+                        whether the requested time is available.
+                    </p>
+                </div>
+
+                <div class="step-card">
+                    <h3>03. Appointment Confirmation</h3>
+
+                    <p>
+                        If the time is available, the appointment
+                        is created in Google Calendar and a
+                        confirmation email is sent.
+                    </p>
+                </div>
+
+                <div class="step-card">
+                    <h3>04. Automated Reminder</h3>
+
+                    <p>
+                        The reminder process identifies eligible
+                        confirmed appointments and sends reminder
+                        emails automatically.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="detail-section">
+
+        <div class="info-card">
+
+            <h2>Key Features</h2>
+
+            <ul>
+                <li>Automated Appointment Request Processing</li>
+                <li>Google Calendar Availability Checking</li>
+                <li>Automatic Calendar Event Creation</li>
+                <li>Booking Confirmation Emails</li>
+                <li>Automated Appointment Reminders</li>
+                <li>Booking Status Tracking</li>
+                <li>Google Sheets Database Integration</li>
+            </ul>
+
+        </div>
+
+    </section>
+
+    <section class="detail-section">
+
+        <div class="info-card">
+
+            <h2>Tools & Technologies</h2>
+
+            <ul>
+                <li>Make (Integromat)</li>
+                <li>Google Sheets</li>
+                <li>Google Calendar</li>
+                <li>Gmail</li>
+            </ul>
+
+        </div>
+
+    </section>
+
+    <section class="detail-section">
+
+        <div class="info-card">
+
+            <h2>Project Outcome</h2>
+
+            <p>
+                The booking workflow successfully checks calendar
+                availability, creates appointments, and sends
+                confirmation emails.
+
+                The reminder workflow has also passed its
+                end-to-end test, successfully identifying eligible
+                bookings, sending reminder emails, and updating
+                their reminder status in Google Sheets.
+            </p>
+
+        </div>
+
+    </section>
+
+    <a href="index.html#projects" class="back-button">
+        ← Back to Projects
+    </a>
+
+</main>
+
+<footer>
+    <p>© 2026 HARRY. All Rights Reserved.</p>
+</footer>
+```
+
+\</body>
+\</html>
