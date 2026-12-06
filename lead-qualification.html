@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Lead Qualification | HARRY</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .project-page {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .project-hero {
+            text-align: center;
+            padding: 55px 25px;
+            margin-bottom: 35px;
+            background: #0d1b2a;
+            border: 1px solid rgba(0, 200, 255, 0.2);
+            border-radius: 18px;
+        }
+
+        .project-hero h1 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .project-hero p {
+            color: #cbd5e1;
+            line-height: 1.9;
+            max-width: 750px;
+            margin: 0 auto 25px;
+        }
+
+        .detail-section {
+            margin-top: 30px;
+        }
+
+        .detail-section .card {
+            padding: 30px;
+            height: 100%;
+        }
+
+        .detail-section h2 {
+            color: #00c8ff;
+            margin-bottom: 18px;
+        }
+
+        .detail-section p {
+            color: #cbd5e1;
+            line-height: 1.9;
+        }
+
+        .detail-section ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 15px;
+        }
+
+        .detail-section li {
+            color: #cbd5e1;
+            margin-bottom: 12px;
+            line-height: 1.7;
+        }
+
+        .detail-section li::before {
+            content: "✓";
+            color: #00c8ff;
+            margin-right: 10px;
+        }
+
+        .workflow {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .workflow .card {
+            padding: 25px;
+        }
+
+        .workflow h3 {
+            color: #ffffff;
+            margin-bottom: 12px;
+        }
+
+        .project-status {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 7px 15px;
+            border: 1px solid #00c8ff;
+            border-radius: 20px;
+            color: #00c8ff;
+            font-size: 12px;
+        }
+
+        .back-button {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 13px 24px;
+            color: #00c8ff;
+            border: 1px solid #00c8ff;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .back-button:hover {
+            background: #00c8ff;
+            color: #07111f;
+        }
+
+        @media (max-width: 600px) {
+            .project-hero h1 {
+                font-size: 29px;
+            }
+
+            .workflow {
+                grid-template-columns: 1fr;
+            }
+
+            .detail-section .card {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">HARRY</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html#projects">Projects</a>
+            <a href="index.html#contact">Contact</a>
+        </nav>
+    </header>
+
+
+    <main class="project-page">
+
+        <!-- PROJECT INTRODUCTION -->
+
+        <section class="project-hero">
+
+            <h1>AI Lead Qualification System</h1>
+
+            <p>
+                An intelligent lead management system that analyzes incoming
+                leads, evaluates their potential, assigns lead scores, and
+                recommends the next business action automatically.
+            </p>
+
+            <span class="project-status">Completed Project</span>
+
+        </section>
+
+
+        <!-- PROJECT OVERVIEW -->
+
+        <section class="detail-section">
+
+            <div class="card">
+
+                <h2>Project Overview</h2>
+
+                <p>
+                    This automation helps businesses evaluate potential
+                    customers without manually reviewing every lead.
+
+                    AI analyzes lead information, evaluates their interests
+                    and budget, and organizes the results directly inside
+                    Google Sheets.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- THE PROBLEM -->
+
+        <section class="detail-section">
+
+            <div class="card">
+
+                <h2>The Problem</h2>
+
+                <p>
+                    Businesses often receive multiple leads with different
+                    budgets, interests, and levels of buying intent.
+
+                    Manually reviewing and prioritizing every lead takes
+                    time and makes it harder to identify the most promising
+                    business opportunities.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- HOW IT WORKS -->
+
+        <section class="detail-section">
+
+            <div class="card">
+
+                <h2>How It Works</h2>
+
+                <div class="workflow">
+
+                    <div class="card">
+                        <h3>01. Trigger</h3>
+
+                        <p>
+                            A new lead is added to the Google Sheets database.
+                        </p>
+                    </div>
+
+
+                    <div class="card">
+                        <h3>02. AI Analysis</h3>
+
+                        <p>
+                            AI analyzes the lead's company, interests,
+                            budget, and other submitted information.
+                        </p>
+                    </div>
+
+
+                    <div class="card">
+                        <h3>03. Lead Qualification</h3>
+
+                        <p>
+                            The system evaluates the lead and generates
+                            a lead score and qualification status.
+                        </p>
+                    </div>
+
+
+                    <div class="card">
+                        <h3>04. Database Update</h3>
+
+                        <p>
+                            The lead score, status, and recommended next
+                            action are saved in Google Sheets.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- KEY FEATURES -->
+
+        <section class="detail-section">
+
+            <div class="card">
+
+                <h2>Key Features</h2>
+
+                <ul>
+                    <li>Automatic Lead Analysis</li>
+                    <li>AI-Based Lead Scoring</li>
+                    <li>Lead Status Classification</li>
+                    <li>Budget and Interest Evaluation</li>
+                    <li>Recommended Next Actions</li>
+                    <li>Automated Google Sheets Updates</li>
+                </ul>
+
+            </div>
+
+        </section>
+
+
+        <!-- TOOLS -->
+
+        <section class="detail-section">
+
+            <div class="card">
+
+                <h2>Tools & Technologies</h2>
+
+                <ul>
+                    <li>Zapier</li>
+                    <li>Google Sheets</li>
+                    <li>AI by Zapier</li>
+                </ul>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECT OUTCOME -->
+
+        <section class="detail-section">
+
+            <div class="card">
+
+                <h2>Project Outcome</h2>
+
+                <p>
+                    The system successfully analyzes new leads, assigns
+                    qualification scores, determines their status, and
+                    updates the database with recommended next actions.
+
+                    This creates a more organized and efficient lead
+                    management process while reducing manual work.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <a href="index.html#projects" class="back-button">
+            ← Back to Projects
+        </a>
+
+    </main>
+
+
+    <footer>
+        <p>© 2026 HARRY. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
